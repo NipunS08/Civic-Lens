@@ -37,7 +37,7 @@ Dependencies and generated builds are installed locally and excluded from Git.
 
 ---
 
-## What it does
+## What CIVIC Lens does
 
 - **Eight cities**: Ottawa, Toronto, Hamilton, Kingston, Brampton, Kitchener, Guelph, Mississauga.
   Pick one with the searchable municipality picker at the top-left of every page (remembered on
